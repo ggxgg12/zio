@@ -1,6 +1,6 @@
 {
-  "versionCode": 219,
-  "versionName": "4.8.156",
-  "url": "https://cdn.jsdelivr.net/gh/ggxgg12/zio@main/ZioBrowser-4.8.156.apk",
-  "notes": "长按菜单、安全中心、最近关闭等新功能与修复"
+  "versionCode": 220,
+  "versionName": "4.8.157",
+  "url": "https://cdn.jsdelivr.net/gh/ggxgg12/zio@main/ZioBrowser-4.8.157.apk",
+  "notes": "检查更新自动切换镜像重试"
 }
