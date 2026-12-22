@@ -1,0 +1,14 @@
+{
+  "versionCode": 229,
+  "versionName": "1.0",
+  "url": "https://cdn.jsdelivr.net/gh/ggxgg12/zio@main/ZioBrowser-1.0.apk",
+  "notes": "覆盖安装，数据保留",
+  "force": false,
+  "minVersionCode": 0,
+  "changelog": [
+    "版本号改回 1.0",
+    "加入强制更新系统",
+    "更新弹窗显示更新介绍",
+    "检查更新隐藏地址输入框"
+  ]
+}
